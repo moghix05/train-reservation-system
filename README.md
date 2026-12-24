@@ -107,3 +107,24 @@ Educational prototype for local demonstration with synthetic data. The existing 
 ## Project context
 
 Academic project submitted as part of Computer Science and Networks Engineering studies at EMSI Rabat.
+
+## Application Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.jpeg)
+
+### Available trains
+![Available trains](screenshots/available-trains.jpeg)
+
+### User registration
+![Registration](screenshots/registration.jpeg)
+
+### Administration dashboard
+![Admin dashboard](screenshots/admin-dashboard.jpeg)
+
+### Train management
+![Train management](screenshots/train-management.jpeg)
+
+### Analytics and statistics
+![Analytics](screenshots/analytics.jpeg)
+
